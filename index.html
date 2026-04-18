@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sanjana Umesh – B.E Information Science student at VVCE Mysore. Portfolio showcasing skills in Java, JavaScript, IoT, and more." />
+  <title>Sanjana Umesh | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- SVG Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+</head>
+<body>
+
+<!-- Bubble Canvas -->
+<canvas id="bubbleCanvas"></canvas>
+
+<!-- ─────────────── NAVBAR ─────────────────────────────────── -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <a href="#home" class="nav-logo">Sanjana<span>.</span></a>
+  <ul id="navLinks">
+    <li><a class="nav-link" href="#home">Home</a></li>
+    <li><a class="nav-link" href="#about">About</a></li>
+    <li><a class="nav-link" href="#skills">Skills</a></li>
+    <li><a class="nav-link" href="#projects">Projects</a></li>
+    <li><a class="nav-link" href="#contact">Contact</a></li>
+  </ul>
+  <button id="burger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ─────────────── HERO ───────────────────────────────────── -->
+<section id="home" aria-label="Hero section">
+  <div class="container hero-inner reveal">
+    <p class="hero-greeting">Hello, world 👋</p>
+    <h1 class="hero-name">I'm <span>Sanjana</span><br>Umesh.</h1>
+    <p id="tagline"></p>
+    <p class="hero-loc">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+        <circle cx="12" cy="9" r="2.5"/>
+      </svg>
+      Mysore, Karnataka
+    </p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn btn-primary" id="contactCTA">
+        <!-- envelope icon -->
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Get In Touch
+      </a>
+      <a href="resume.pdf" download class="btn btn-outline" id="resumeBtn">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download CV
+      </a>
+    </div>
+    <div class="hero-socials">
+      <a href="https://github.com/sanjanaa2007" target="_blank" rel="noopener" aria-label="GitHub" id="heroGitHub">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/sanjana-umesh-603693374" target="_blank" rel="noopener" aria-label="LinkedIn" id="heroLinkedIn">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </a>
+      <a href="mailto:sanjanaumesh24@gmail.com" aria-label="Email" id="heroEmail">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ─────────────── ABOUT ──────────────────────────────────── -->
+<section id="about" aria-label="About section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+        <div class="divider"></div>
+        <p>Hi! I'm <strong>Sanjana Umesh</strong>, a passionate B.E Information Science student at VVCE, Mysore. I'm on a journey to explore the intersection of technology, creativity, and problem-solving.</p>
+        <p>From writing my first line of Java to building an IoT-based assistive device, I love learning by doing. I believe every line of code has the potential to make someone's life a little better.</p>
+        <p>When I'm not studying or coding, I channel my energy into leadership and teamwork — because I believe great ideas grow best in collaboration.</p>
+      </div>
+      <div class="about-cards reveal">
+        <div class="acard">
+          <div class="acard-icon">🎓</div>
+          <div class="acard-label">Degree</div>
+          <div class="acard-val">B.E – Information Science</div>
+          <div class="acard-sub">2024 – 2028</div>
+        </div>
+        <div class="acard">
+          <div class="acard-icon">🏫</div>
+          <div class="acard-label">College</div>
+          <div class="acard-val">VVCE, Mysore</div>
+          <div class="acard-sub">Karnataka</div>
+        </div>
+        <div class="acard">
+          <div class="acard-icon">⭐</div>
+          <div class="acard-label">Current CGPA</div>
+          <div class="acard-val">7.98</div>
+          <div class="acard-sub">Actively improving</div>
+        </div>
+        <div class="acard">
+          <div class="acard-icon">📍</div>
+          <div class="acard-label">Based In</div>
+          <div class="acard-val">Mysore, Karnataka</div>
+          <div class="acard-sub">India</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── SKILLS ─────────────────────────────────── -->
+<section id="skills" aria-label="Skills section">
+  <div class="container">
+    <div class="reveal" style="text-align:center; max-width:560px; margin: 0 auto 3rem;">
+      <span class="section-tag">What I Know</span>
+      <h2 class="section-title">My Skills</h2>
+      <div class="divider" style="margin-inline:auto;"></div>
+      <p class="section-sub">A snapshot of the technologies and tools I work with.</p>
+    </div>
+    <div class="skills-grid">
+      <!-- Programming Languages -->
+      <div class="skill-cat reveal">
+        <div class="skill-cat-title">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+          Programming Languages
+        </div>
+        <div class="skill-item">
+          <div class="skill-row"><span class="skill-name">Java</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="80%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-row"><span class="skill-name">C</span><span class="skill-pct">75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="75%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-row"><span class="skill-name">JavaScript</span><span class="skill-pct">70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="70%"></div></div>
+        </div>
+      </div>
+      <!-- Web & DB -->
+      <div class="skill-cat reveal">
+        <div class="skill-cat-title">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          Web & Database
+        </div>
+        <div class="skill-item">
+          <div class="skill-row"><span class="skill-name">HTML / CSS</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="85%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-row"><span class="skill-name">SQL</span><span class="skill-pct">70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="70%"></div></div>
+        </div>
+        <div style="margin-top:1.2rem;">
+          <div class="skill-cat-title" style="margin-bottom:.8rem;">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            Tools & Tech
+          </div>
+          <div class="tag-cloud">
+            <span class="tag">VS Code</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">IoT</span>
+            <span class="tag">Machine Learning</span>
+          </div>
+        </div>
+      </div>
+      <!-- Soft Skills -->
+      <div class="skill-cat reveal">
+        <div class="skill-cat-title">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Soft Skills
+        </div>
+        <div class="tag-cloud">
+          <span class="tag">🎯 Leadership</span>
+          <span class="tag">🧩 Problem Solving</span>
+          <span class="tag">🤝 Teamwork</span>
+          <span class="tag">💡 Creativity</span>
+          <span class="tag">🔎 Curiosity</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── PROJECTS ──────────────────────────────── -->
+<section id="projects" aria-label="Projects section">
+  <div class="container">
+    <div class="reveal" style="max-width:560px; margin-bottom:3rem;">
+      <span class="section-tag">What I've Built</span>
+      <h2 class="section-title">Projects</h2>
+      <div class="divider"></div>
+      <p class="section-sub">Real-world problems solved with code and creativity.</p>
+    </div>
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <article class="proj-card reveal">
+        <div class="proj-img" aria-hidden="true">🦯</div>
+        <div class="proj-body">
+          <span class="proj-cat">IoT</span>
+          <h3 class="proj-title">Blind Stick with Voice Assistant</h3>
+          <p class="proj-desc">An IoT-based assistive device designed to detect obstacles and guide users through audio alerts. It improves mobility and safety for visually impaired individuals using sensors and real-time voice feedback.</p>
+          <div class="proj-tags">
+            <span class="proj-tag">Arduino</span>
+            <span class="proj-tag">Sensors</span>
+            <span class="proj-tag">Voice Module</span>
+            <span class="proj-tag">IoT</span>
+          </div>
+          <span class="proj-status">Completed</span>
+        </div>
+      </article>
+      <!-- Placeholder / more coming soon -->
+      <article class="proj-card reveal" style="opacity:.7;">
+        <div class="proj-img" aria-hidden="true">🚀</div>
+        <div class="proj-body">
+          <span class="proj-cat">Coming Soon</span>
+          <h3 class="proj-title">More Projects on the Way</h3>
+          <p class="proj-desc">I'm actively working on new ideas at the intersection of software, AI, and IoT. Stay tuned for updates!</p>
+          <div class="proj-tags">
+            <span class="proj-tag">Java</span>
+            <span class="proj-tag">ML</span>
+            <span class="proj-tag">Web</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── CONTACT ───────────────────────────────── -->
+<section id="contact" aria-label="Contact section">
+  <div class="container">
+    <div class="reveal" style="max-width:560px; margin-bottom:3rem;">
+      <span class="section-tag">Say Hello</span>
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="divider"></div>
+      <p class="section-sub">Have a question, collaboration idea, or just want to say hi? My inbox is open!</p>
+    </div>
+    <div class="contact-grid">
+      <!-- Contact Info -->
+      <div class="contact-info reveal">
+        <div class="cinfo-item">
+          <div class="cinfo-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="cinfo-label">Email</div>
+            <div class="cinfo-val"><a href="mailto:sanjanaumesh24@gmail.com">sanjanaumesh24@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="cinfo-item">
+          <div class="cinfo-icon">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <div>
+            <div class="cinfo-label">LinkedIn</div>
+            <div class="cinfo-val"><a href="https://www.linkedin.com/in/sanjana-umesh-603693374" target="_blank" rel="noopener">sanjana-umesh</a></div>
+          </div>
+        </div>
+        <div class="cinfo-item">
+          <div class="cinfo-icon">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </div>
+          <div>
+            <div class="cinfo-label">GitHub</div>
+            <div class="cinfo-val"><a href="https://github.com/sanjanaa2007" target="_blank" rel="noopener">sanjanaa2007</a></div>
+          </div>
+        </div>
+        <div class="cinfo-item">
+          <div class="cinfo-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          </div>
+          <div>
+            <div class="cinfo-label">Location</div>
+            <div class="cinfo-val">Mysore, Karnataka, India</div>
+          </div>
+        </div>
+      </div>
+      <!-- Form -->
+      <div class="reveal">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="cName">Your Name</label>
+            <input type="text" id="cName" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="cEmail">Email Address</label>
+            <input type="email" id="cEmail" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="cMsg">Message</label>
+            <textarea id="cMsg" name="message" placeholder="Hi Sanjana, I'd love to connect…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-send" id="sendBtn">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── FOOTER ─────────────────────────────────── -->
+<footer>
+  <p>© <span id="year"></span> <strong>Sanjana Umesh</strong> · Crafted with <span class="footer-heart">♥</span> &amp; curiosity · Mysore, Karnataka</p>
+</footer>
+
+<!-- Toast notification -->
+<div id="toast" role="alert" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
